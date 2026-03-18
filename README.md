@@ -80,7 +80,7 @@ Este projeto foi criado com o objetivo de consolidar conhecimentos em desenvolvi
 
 ## 🌐 Acesse o projeto
 
-🔗 https://seu-link-aqui.com
+🔗 https://gabriell230g.github.io/GameHub/
 
 ---
 
