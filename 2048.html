@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>2048</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/2048Style.css">
+</head>
+<body>
+  <div id="g-root">
+    <div style="text-align:center">
+      <div id="g-title">2048</div>
+      <div id="g-status">Junte os números!</div>
+    </div>
+    <div id="g-stats">
+      <div class="g-card"><div class="g-card-label">Pontos</div><div class="g-card-value" id="g-score">0</div></div>
+      <div class="g-card gold"><div class="g-card-label">Recorde</div><div class="g-card-value" id="g-best">0</div></div>
+    </div>
+    <div id="g-board-wrap">
+      <div id="g-board">
+        <div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div>
+        <div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div>
+        <div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div>
+        <div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div><div class="g-cell"></div>
+        <div id="g-tiles"></div>
+        <div id="g-overlay">
+          <div id="g-overlay-title">Game Over</div>
+          <div id="g-overlay-sub"></div>
+          <button id="g-play-btn" onclick="newGame()">Jogar Novamente</button>
+        </div>
+      </div>
+    </div>
+    <button id="g-new-btn" onclick="newGame()">Nova Partida</button>
+    <div id="g-kbd">
+      <div class="kbd">←</div>
+      <div style="display:flex;flex-direction:column;gap:4px;align-items:center"><div class="kbd">↑</div><div class="kbd">↓</div></div>
+      <div class="kbd">→</div>
+    </div>
+    <div id="g-footer">Some os blocos iguais para chegar ao 2048</div>
+  </div>
+<script src="./js/2048Script.js"></script>
+</body>
+</html>

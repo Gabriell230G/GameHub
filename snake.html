@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Snake</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/snakeStyle.css">
+</head>
+
+<body>
+  <div id="sn-root">
+    <div style="text-align:center">
+      <div id="sn-title">Snake Game</div>
+      <div id="sn-status">Pronto!</div>
+    </div>
+    <div id="sn-stats">
+      <div class="sn-card"><div class="sn-card-label">Pontos</div><div class="sn-card-value" id="sn-score">0</div></div>
+      <div class="sn-card gold"><div class="sn-card-label">Recorde</div><div class="sn-card-value" id="sn-best">0</div></div>
+      <div class="sn-card"><div class="sn-card-label">Nível</div><div class="sn-card-value" id="sn-level">1</div></div>
+    </div>
+    <div id="sn-speed">
+      <button class="spd-btn" id="spd-slow" onclick="setSpeed('slow')">Devagar<span class="spd-sub">250ms</span></button>
+      <button class="spd-btn active" id="spd-normal" onclick="setSpeed('normal')">Normal<span class="spd-sub">140ms</span></button>
+      <button class="spd-btn" id="spd-fast" onclick="setSpeed('fast')">Rápido<span class="spd-sub">60ms</span></button>
+    </div>
+    <div id="sn-canvas-wrap">
+      <canvas id="sn-canvas" width="360" height="360"></canvas>
+      <div id="sn-overlay">
+        <div id="sn-overlay-title">Snake</div>
+        <div id="sn-overlay-sub">Use as setas do teclado para mover<br>A cobra acelera a cada nível</div>
+        <button id="sn-play-btn" onclick="startGame()">Jogar</button>
+      </div>
+    </div>
+    <div id="sn-kbd">
+      <div class="kbd">←</div>
+      <div style="display:flex;flex-direction:column;gap:4px;align-items:center"><div class="kbd">↑</div><div class="kbd">↓</div></div>
+      <div class="kbd">→</div>
+    </div>
+    <div id="sn-footer">Item dourado aparece a cada 50 pts e vale 30 pontos</div>
+  </div>
+  <script src="./js/snakeScript.js"></script>
+</body>
+</html>

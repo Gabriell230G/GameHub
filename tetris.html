@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Tetris</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/tetrisStyle.css">
+</head>
+
+<body>
+  <div id="t-root">
+    <div style="text-align:center">
+      <div class="t-label">Tetris</div>
+      <div id="t-status">Pronto!</div>
+    </div>
+
+    <div id="t-stats">
+      <div class="t-card"><div class="t-card-label">Pontos</div><div class="t-card-value" id="t-score">0</div></div>
+      <div class="t-card gold"><div class="t-card-label">Recorde</div><div class="t-card-value" id="t-best">0</div></div>
+      <div class="t-card"><div class="t-card-label">Nível</div><div class="t-card-value" id="t-level">1</div></div>
+      <div class="t-card"><div class="t-card-label">Linhas</div><div class="t-card-value" id="t-lines">0</div></div>
+    </div>
+
+    <div id="t-main">
+      <div id="t-board-wrap">
+        <canvas id="t-canvas" width="200" height="400"></canvas>
+        <div id="t-overlay">
+          <div id="t-overlay-title">Tetris</div>
+          <div id="t-overlay-sub">← → mover &nbsp;|&nbsp; ↑ girar<br>↓ acelerar &nbsp;|&nbsp; Espaço drop</div>
+          <button id="t-play-btn" onclick="startGame()">Jogar</button>
+        </div>
+      </div>
+
+      <div id="t-side">
+        <div class="t-side-card">
+          <div class="t-side-label">Próxima</div>
+          <canvas id="t-next-canvas" width="64" height="64"></canvas>
+        </div>
+        <div class="t-side-card">
+          <div class="t-side-label">Nível</div>
+          <div id="t-level-bar-wrap"><div id="t-level-bar"></div></div>
+          <div style="font-size:11px;color:#888;font-weight:700" id="t-lvl-num">1</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="t-kbd">
+      <div class="kbd">←</div>
+      <div style="display:flex;flex-direction:column;gap:3px;align-items:center">
+        <div class="kbd">↑</div><div class="kbd">↓</div>
+      </div>
+      <div class="kbd">→</div>
+      <div class="kbd" style="min-width:52px">espaço</div>
+    </div>
+
+    <div id="t-footer">↑ girar &nbsp;·&nbsp; ↓ acelerar &nbsp;·&nbsp; espaço = drop imediato</div>
+  </div>
+  <script src="./js/tetrisScript.js"></script>
+</body>
+</html>

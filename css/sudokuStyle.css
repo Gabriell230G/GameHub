@@ -1,0 +1,228 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+    
+body { 
+    background: #141414; 
+    display: flex; 
+    justify-content: center; 
+    padding: 32px 16px 48px; 
+    min-height: 100vh; 
+}
+    
+#su-root { 
+    font-family: 'Space Mono', monospace; 
+    background: #1e1e1e; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 2rem 1rem 2.5rem;
+    gap: 1.2rem; 
+    border-radius: 12px;
+    width: 100%; 
+    max-width: 440px; 
+}
+    
+.su-label { 
+    font-size: 12px; 
+    letter-spacing: 0.22em; 
+    text-transform: uppercase; 
+    color: #666; 
+}
+
+#su-status { 
+    font-size: 18px; 
+    font-weight: 700; 
+    color: #d4d0c8;
+    min-height: 28px; 
+    letter-spacing: 0.05em; 
+    text-align:center; 
+}
+
+#su-stats { 
+    display: flex; 
+    gap: 10px; 
+}
+
+.su-card { 
+    background: #2a2a2a; 
+    border: 1px solid #383838; 
+    border-radius: 8px; 
+    padding: 7px 14px; 
+    text-align: center; 
+    min-width: 74px; 
+}
+
+.su-card-label { 
+    font-size: 10px; 
+    letter-spacing: 0.16em; 
+    color: #777; 
+    text-transform: uppercase; 
+}
+
+.su-card-value { 
+    font-size: 22px; 
+    font-weight: 700; 
+    color: #d4d0c8; 
+    margin-top: 2px; 
+}
+
+#su-diff { 
+    display: flex; 
+    gap: 8px; 
+}
+
+.su-diff-btn { 
+    background: #2a2a2a; 
+    border: 1px solid #404040; 
+    border-radius: 8px; 
+    color: #888; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 11px; 
+    letter-spacing: 0.12em; 
+    padding: 7px 14px; 
+    cursor: pointer; 
+    text-transform: uppercase; 
+    transition: all 0.12s; 
+}
+
+.su-diff-btn.active { 
+    background: #333; 
+    border-color: #666; 
+    color: #d4d0c8; 
+}
+
+#su-grid {
+    display: grid; 
+    grid-template-columns: repeat(9,1fr);
+    border: 2px solid #555; 
+    border-radius: 6px; 
+    overflow: hidden;
+    width: 360px;
+}
+.su-cell {
+    width: 40px; 
+    height: 40px;
+    background: #222; 
+    border: 0.5px solid #333;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    font-size: 17px; 
+    font-weight: 700; 
+    cursor: pointer;
+    transition: background 0.1s; 
+    position: relative; 
+    user-select: none;
+    color: #d4d0c8;
+}
+
+.su-cell.given { 
+    color: #aaa; 
+    cursor: default; 
+}
+    
+.su-cell.selected { 
+    background: #2a3a4a !important; 
+}
+    
+.su-cell.highlight { 
+    background: #252525; 
+}
+    
+.su-cell.error { 
+    color: #e24b4a; 
+}
+    
+.su-cell.correct { 
+    color: #4fc97a; 
+}
+   
+/* box borders */
+.su-cell:nth-child(3n) { 
+    border-right: 2px solid #555; 
+}
+    
+.su-cell:nth-child(n+19):nth-child(-n+27),
+    
+.su-cell:nth-child(n+46):nth-child(-n+54) { 
+    border-bottom: 2px solid #555; 
+}
+  
+#su-numpad { 
+    display: flex; 
+    gap: 8px; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+}
+    
+.su-num-btn { 
+    width: 36px; 
+    height: 36px; 
+    background: #2a2a2a; 
+    border: 1px solid #404040; 
+    border-radius: 6px; 
+    color: #d4d0c8; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 14px; 
+    font-weight: 700; 
+    cursor: pointer; 
+    transition: background 0.1s, transform 0.08s; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+    
+.su-num-btn:hover { 
+    background: #333; 
+}
+    
+.su-num-btn:active { 
+    transform: scale(0.93); 
+}
+    
+.su-num-btn.erase { 
+    color: #e24b4a; 
+    font-size: 16px; 
+}
+ 
+#su-actions { 
+    display: flex; gap: 8px; 
+}
+    
+.su-action-btn { 
+    background: #2a2a2a; 
+    border: 1px solid #404040; 
+    border-radius: 8px; 
+    color: #d4d0c8; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 11px; 
+    letter-spacing: 0.12em; 
+    padding: 8px 16px; 
+    cursor: pointer; 
+    text-transform: uppercase; 
+    transition: background 0.1s, 
+    transform 0.1s; 
+}
+    
+.su-action-btn:hover { 
+    background: #333; 
+}
+    
+.su-action-btn:active { 
+    transform: scale(0.97); 
+}
+    
+.su-action-btn.hint-btn { 
+    color: #c8a84a; 
+    border-color: #4a3818; 
+}
+   
+#su-footer { 
+    font-size: 10px; 
+    color: #555; 
+    letter-spacing: 0.07em; 
+    text-align: center;
+}

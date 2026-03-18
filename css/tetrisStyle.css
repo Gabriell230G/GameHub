@@ -1,0 +1,213 @@
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+    
+body { 
+    background: #141414; 
+    display: flex; 
+    justify-content: center; 
+    padding: 32px 16px 48px; 
+    min-height: 100vh; 
+}
+
+#t-root { 
+    font-family: 'Space Mono', monospace; 
+    background: #1e1e1e; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 2rem 1rem 2.5rem; 
+    gap: 1.1rem; 
+    border-radius: 12px; 
+    width: 100%; 
+    max-width: 480px; 
+}
+
+.t-label { 
+    font-size: 12px; 
+    letter-spacing: 0.22em; 
+    text-transform: uppercase; 
+    color: #666; 
+}
+
+#t-status { 
+    font-size: 20px; 
+    font-weight: 700; 
+    color: #d4d0c8; 
+    min-height: 28px; 
+    letter-spacing: 0.05em; 
+    text-align:center; 
+}
+
+#t-stats { 
+    display: flex; 
+    gap: 10px; 
+}
+
+.t-card { 
+    background: #2a2a2a; 
+    border: 1px solid #383838; 
+    border-radius: 8px; 
+    padding: 7px 14px; 
+    text-align: center; 
+    min-width: 78px; 
+}
+
+.t-card-label { 
+    font-size: 10px; 
+    letter-spacing: 0.16em; 
+    color: #777; 
+    text-transform: uppercase; 
+}
+
+.t-card-value { 
+    font-size: 22px; 
+    font-weight: 700; 
+    color: #d4d0c8; 
+    margin-top: 2px; 
+}
+
+.t-card.gold .t-card-value { 
+    color: #c8a84a; 
+}
+
+#t-main { 
+    display: flex; 
+    gap: 12px; 
+    align-items: 
+    flex-start; 
+}
+
+#t-board-wrap { 
+    border: 1px solid #333; 
+    border-radius: 8px; 
+    overflow: hidden; 
+    position: relative; 
+}
+
+#t-canvas { 
+    display: block; 
+}
+
+#t-side { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px;
+    width: 80px; 
+}
+
+.t-side-card { 
+    background: #2a2a2a; 
+    border: 1px solid #383838; 
+    border-radius: 8px; 
+    padding: 10px 8px; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 6px; 
+}
+
+.t-side-label { 
+    font-size: 9px; 
+    letter-spacing: 0.14em; 
+    text-transform: uppercase; 
+    color: #666; 
+}
+
+#t-next-canvas { 
+    display: block; 
+}
+
+#t-level-bar-wrap { 
+    width: 100%; 
+    background: #232323; 
+    border-radius: 4px; 
+    height: 6px; 
+    overflow: hidden; 
+}
+
+#t-level-bar { 
+    height: 100%; 
+    background: #c8a84a; 
+    border-radius: 4px; 
+    transition: width 0.3s; 
+    width: 0%; 
+}
+
+#t-overlay { 
+    position: absolute; 
+    inset: 0; 
+    background: rgba(20,20,20,0.9); 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 14px; 
+}
+
+#t-overlay-title { 
+    font-size: 20px; 
+    font-weight: 700; 
+    color: #d4d0c8; 
+    letter-spacing: 0.08em; 
+    text-align:center; 
+}
+
+#t-overlay-sub { 
+    font-size: 11px; 
+    color: #666; 
+    letter-spacing: 0.1em; 
+    text-align: center; 
+    line-height: 2; 
+}
+
+#t-play-btn { 
+    background: #2e2e2e; 
+    border: 1px solid #555; 
+    border-radius: 8px; 
+    color: #d4d0c8; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 12px; 
+    letter-spacing: 0.14em; 
+    padding: 11px 26px; 
+    cursor: pointer; 
+    text-transform: uppercase; 
+    transition: background 0.1s, transform 0.1s; 
+}
+
+#t-play-btn:hover { 
+    background: #383838; 
+}
+
+#t-play-btn:active { 
+    transform: scale(0.97); 
+}
+
+#t-kbd {
+    display: flex; 
+    align-items: center; 
+    gap: 6px; 
+}
+
+.kbd { 
+    background: #2a2a2a; 
+    border: 1px solid #444; 
+    border-bottom: 3px solid #333; 
+    border-radius: 5px; 
+    color: #888; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 10px; 
+    padding: 3px 7px; 
+    min-width: 28px; 
+    text-align: center;
+ }
+
+#t-footer { 
+    font-size: 10px; 
+    color: #555; 
+    letter-spacing: 0.07em; 
+    text-align: center;
+    line-height: 1.8; 
+}

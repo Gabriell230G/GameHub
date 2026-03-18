@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" href="./images/logo gamehub.png" type="image/x-icon">
+  <title>Game Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <div id="nav">
+    <div id="nav-logo" onclick="goMenu()">Game<span>Hub</span></div>
+    <button id="nav-back" onclick="goMenu()">◀ Voltar</button>
+    <span id="nav-game-title"></span>
+  </div>
+
+  <div id="menu">
+    <div id="menu-header">
+      <h1>Game<span style="color:#c8a84a">Hub</span></h1>
+      <p>7 jogos — escolha e divirta-se</p>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Clássicos</div>
+      <div id="game-grid">
+
+        <div class="game-card" data-game="ttt" onclick="openGame('ttt')">
+          <div class="game-icon">🎮</div>
+          <div class="game-name">Tic Tac Toe</div>
+          <div class="game-desc">Jogue contra um amigo<br>ou desafie a CPU</div>
+          <div class="game-badge badge-red">2 jogadores / CPU</div>
+        </div>
+
+        <div class="game-card" data-game="pong" onclick="openGame('pong')">
+          <div class="game-icon">🏓</div>
+          <div class="game-name">Pong</div>
+          <div class="game-desc">O clássico de raquetes<br>vs CPU ou 2 jogadores</div>
+          <div class="game-badge badge-green">2 jogadores / CPU</div>
+        </div>
+
+        <div class="game-card" data-game="snake" onclick="openGame('snake')">
+          <div class="game-icon">🐍</div>
+          <div class="game-name">Snake</div>
+          <div class="game-desc">Coma os itens e cresça<br>sem bater nas paredes</div>
+          <div class="game-badge badge-green">3 velocidades</div>
+        </div>
+
+        <div class="game-card" data-game="tetris" onclick="openGame('tetris')">
+          <div class="game-icon">🧱</div>
+          <div class="game-name">Tetris</div>
+          <div class="game-desc">Encaixe as peças e<br>limpe as linhas</div>
+          <div class="game-badge badge-cyan">Recorde + níveis</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Puzzles</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px">
+
+        <div class="game-card" data-game="memory" onclick="openGame('memory')">
+          <div class="game-icon">🃏</div>
+          <div class="game-name">Memória</div>
+          <div class="game-desc">Encontre todos os pares<br>no menor tempo</div>
+          <div class="game-badge badge-blue">3 dificuldades</div>
+        </div>
+
+        <div class="game-card" data-game="2048" onclick="openGame('2048')">
+          <div class="game-icon">🔢</div>
+          <div class="game-name">2048</div>
+          <div class="game-desc">Some os blocos iguais<br>e chegue ao 2048</div>
+          <div class="game-badge badge-gold">Recorde salvo</div>
+        </div>
+
+        <div class="game-card" data-game="sudoku" onclick="openGame('sudoku')">
+          <div class="game-icon">🔷</div>
+          <div class="game-name">Sudoku</div>
+          <div class="game-desc">Preencha o grid 9×9<br>sem repetir números</div>
+          <div class="game-badge badge-purple">3 dificuldades</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="menu-footer">Todos os jogos rodam no navegador &mdash; sem instalação</div>
+
+  <div id="game-view">
+    <iframe id="game-frame" scrolling="auto" allowfullscreen></iframe>
+  </div>
+  <script src="./js/script.js"></script>
+</body>
+</html>

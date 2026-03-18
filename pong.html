@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Pong</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/pongStyle.css">
+</head>
+
+<body>
+  <div id="p-root">
+    <div style="text-align:center">
+      <div class="p-label">Pong</div>
+      <div id="p-status">Escolha o modo!</div>
+    </div>
+
+    <div id="p-scores">
+      <div class="p-score-side left">
+        <div class="p-score-label" id="p-label-l">Jogador</div>
+        <div class="p-score-val" id="p-score-l">0</div>
+      </div>
+      <div class="p-vs">VS</div>
+      <div class="p-score-side right">
+        <div class="p-score-label" id="p-label-r">CPU</div>
+        <div class="p-score-val" id="p-score-r">0</div>
+      </div>
+    </div>
+
+    <div id="p-mode">
+      <button class="p-mode-btn active" id="pm-cpu" onclick="setMode('cpu')">vs CPU</button>
+      <button class="p-mode-btn" id="pm-pvp" onclick="setMode('pvp')">2 Jogadores</button>
+    </div>
+
+    <div id="p-canvas-wrap">
+      <canvas id="p-canvas" width="400" height="260"></canvas>
+      <div id="p-overlay">
+        <div id="p-overlay-title">Pong</div>
+        <div id="p-overlay-sub" id="p-overlay-sub">W/S — jogador esquerdo<br>↑/↓ — jogador direito (2P)</div>
+        <button id="p-play-btn" onclick="startGame()">Jogar</button>
+      </div>
+    </div>
+
+    <div id="p-kbd">
+      <div class="p-kbd-group">
+        <div class="p-kbd-label">Esquerda</div>
+        <div class="kbd">W</div>
+        <div class="kbd">S</div>
+      </div>
+      <div class="p-kbd-group">
+        <div class="p-kbd-label">Direita (2P)</div>
+        <div class="kbd">↑</div>
+        <div class="kbd">↓</div>
+      </div>
+    </div>
+
+    <div id="p-footer">Primeiro a 7 pontos vence &mdash; a bola acelera com o tempo</div>
+  </div>
+
+  <script src="./js/pongScript.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+* { 
+    box-sizing: border-box;
+    margin: 0; 
+    padding: 0; 
+}
+body { 
+    background: #141414; 
+    display: flex; 
+    justify-content: center; 
+    padding: 32px 16px 48px; 
+    min-height: 100vh; 
+}
+
+#sn-root { 
+    font-family: 'Space Mono', monospace; 
+    background: #1e1e1e; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    padding: 2rem 1rem 2.5rem; 
+    gap: 1.2rem; 
+    border-radius: 12px; 
+    min-height: 580px;
+    width: 100%; 
+    max-width: 420px; 
+}
+
+#sn-title { 
+    font-size: 12px; 
+    letter-spacing: 0.22em; 
+    text-transform: uppercase; 
+    color: #666; 
+}
+
+#sn-status { 
+    font-size: 20px; 
+    font-weight: 700; 
+    color: #d4d0c8; 
+    min-height: 30px; 
+    margin-top: 4px; 
+    letter-spacing: 0.05em; 
+}
+
+#sn-stats { 
+    display: flex; 
+    gap: 10px; 
+}
+
+.sn-card { 
+    background: #2a2a2a; 
+    border: 1px solid #383838; 
+    border-radius: 8px; 
+    padding: 7px 16px; 
+    text-align: center;
+    min-width: 80px; 
+}
+
+.sn-card-label { 
+    font-size: 10px; 
+    letter-spacing: 0.16em; 
+    color: #777; 
+    text-transform: uppercase; 
+}
+
+.sn-card-value { 
+    font-size: 24px; 
+    font-weight: 700; 
+    color: #d4d0c8; 
+    margin-top: 2px; 
+}
+
+.sn-card.gold .sn-card-value { 
+    color: #c8a84a; 
+}
+
+#sn-speed { 
+    display: flex; 
+    gap: 8px; 
+}
+
+.spd-btn { 
+    background: #2a2a2a; 
+    border: 1px solid #404040; 
+    border-radius: 8px; 
+    color: #888; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 11px; 
+    letter-spacing: 0.12em; 
+    padding: 6px 14px; 
+    cursor: pointer; 
+    text-transform: uppercase; 
+    transition: all 0.12s; 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    gap: 3px; 
+}
+
+.spd-btn.active { 
+    background: #333; 
+    border-color: #666; 
+    color: #d4d0c8; 
+}
+
+.spd-sub { 
+    font-size: 9px; 
+    color: #555; 
+    letter-spacing: 0.08em; 
+}
+
+.spd-btn.active .spd-sub { 
+    color: #888; 
+}
+
+#sn-canvas-wrap { 
+    position: relative; 
+    border: 1px solid #333; 
+    border-radius: 10px; 
+    overflow: hidden; 
+}
+
+#sn-canvas { 
+    display: block; 
+}
+
+#sn-overlay { 
+    position: absolute; 
+    inset: 0; 
+    background: rgba(20,20,20,0.88); 
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 14px; 
+    border-radius: 10px; 
+}
+
+#sn-overlay-title { 
+    font-size: 22px; 
+    font-weight: 700; 
+    color: #d4d0c8; 
+    letter-spacing: 0.08em; 
+    text-align: center; 
+}
+
+#sn-overlay-sub { 
+    font-size: 12px; 
+    color: #666; 
+    letter-spacing: 0.12em; 
+    text-align: center; 
+    line-height: 1.9; 
+}
+
+#sn-play-btn { 
+    background: #2e2e2e; 
+    border: 1px solid #555; 
+    border-radius: 8px; 
+    color: #d4d0c8; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 13px; 
+    letter-spacing: 0.14em; 
+    padding: 12px 32px; 
+    cursor: pointer; 
+    text-transform: uppercase; 
+    transition: background 0.1s, transform 0.1s; 
+}
+
+#sn-play-btn:hover { 
+    background: #383838; 
+}
+
+#sn-play-btn:active { 
+    transform: scale(0.97); 
+}
+
+#sn-kbd { 
+    display: flex; 
+    align-items: 
+    center; gap: 6px; 
+}
+
+.kbd { 
+    background: #2a2a2a; 
+    border: 1px solid #444; 
+    border-bottom: 3px solid #333;
+    border-radius: 5px; 
+    color: #888; 
+    font-family: 'Space Mono', monospace; 
+    font-size: 11px; 
+    padding: 4px 8px; 
+    min-width: 32px; 
+    text-align: center; 
+}
+    
+#sn-footer { 
+    font-size: 11px; 
+    color: #555; 
+    letter-spacing: 0.07em; 
+    text-align: center; 
+}

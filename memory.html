@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Jogo da Memória</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/memoryStyle.css">
+</head>
+
+<body>
+  <div id="mg-root">
+    <div style="text-align:center">
+      <div style="font-size:12px;letter-spacing:0.22em;text-transform:uppercase;color:#666">Jogo da Memória</div>
+      <div id="mg-status">Encontre os pares!</div>
+    </div>
+    <div id="mg-stats">
+      <div class="stat-card"><div class="stat-label">Tentativas</div><div class="stat-value" id="st-moves">0</div></div>
+      <div class="stat-card"><div class="stat-label">Pares</div><div class="stat-value" id="st-pairs">0</div></div>
+      <div class="stat-card"><div class="stat-label">Tempo</div><div class="stat-value" id="st-time">0s</div></div>
+    </div>
+    <div id="mg-difficulty">
+      <button class="diff-btn" id="d-easy" onclick="startGame('easy')">Fácil 4×4</button>
+      <button class="diff-btn active" id="d-med" onclick="startGame('med')">Médio 4×6</button>
+      <button class="diff-btn" id="d-hard" onclick="startGame('hard')">Difícil 6×6</button>
+    </div>
+    <div id="mg-records">
+      <div id="mg-records-title">★ Recordes — <span id="rec-diff-label">Médio 4×6</span></div>
+      <div class="rec-row"><span class="rec-label">Menor tempo</span><span class="rec-divider"></span><span class="rec-value" id="rec-time">—</span></div>
+      <div class="rec-row"><span class="rec-label">Menos tentativas</span><span class="rec-divider"></span><span class="rec-value" id="rec-moves">—</span></div>
+    </div>
+    <div id="mg-board"></div>
+    <button id="mg-btn" onclick="startGame(currentDiff)">Nova Partida</button>
+    <div id="mg-footer">Vire duas cartas por vez &mdash; recordes salvos por dificuldade</div>
+  </div>
+<script src="./js/memoryScript.js"></script>
+</body>
+</html>

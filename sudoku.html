@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Sudoku</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/sudokuStyle.css">
+</head>
+
+<body>
+  <div id="su-root">
+    <div style="text-align:center">
+      <div class="su-label">Sudoku</div>
+      <div id="su-status">Preencha o grid!</div>
+    </div>
+
+    <div id="su-stats">
+      <div class="su-card"><div class="su-card-label">Tempo</div><div class="su-card-value" id="su-time">0s</div></div>
+      <div class="su-card"><div class="su-card-label">Erros</div><div class="su-card-value" id="su-errors">0</div></div>
+      <div class="su-card"><div class="su-card-label">Dicas</div><div class="su-card-value" id="su-hints">3</div></div>
+    </div>
+
+    <div id="su-diff">
+      <button class="su-diff-btn" id="sd-easy" onclick="newGame('easy')">Fácil</button>
+      <button class="su-diff-btn active" id="sd-med" onclick="newGame('med')">Médio</button>
+      <button class="su-diff-btn" id="sd-hard" onclick="newGame('hard')">Difícil</button>
+    </div>
+
+    <div id="su-grid"></div>
+
+    <div id="su-numpad">
+      <button class="su-num-btn" onclick="inputNum(1)">1</button>
+      <button class="su-num-btn" onclick="inputNum(2)">2</button>
+      <button class="su-num-btn" onclick="inputNum(3)">3</button>
+      <button class="su-num-btn" onclick="inputNum(4)">4</button>
+      <button class="su-num-btn" onclick="inputNum(5)">5</button>
+      <button class="su-num-btn" onclick="inputNum(6)">6</button>
+      <button class="su-num-btn" onclick="inputNum(7)">7</button>
+      <button class="su-num-btn" onclick="inputNum(8)">8</button>
+      <button class="su-num-btn" onclick="inputNum(9)">9</button>
+      <button class="su-num-btn erase" onclick="inputNum(0)">✕</button>
+    </div>
+
+    <div id="su-actions">
+      <button class="su-action-btn hint-btn" onclick="useHint()">Dica ★</button>
+      <button class="su-action-btn" onclick="newGame(currentDiff)">Nova Partida</button>
+    </div>
+
+    <div id="su-footer">Clique numa célula e use o numpad ou teclado &mdash; 3 dicas disponíveis</div>
+  </div>
+  <script src="./js/sudokuScript.js"></script>
+</body>
+</html>
